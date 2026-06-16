@@ -1,0 +1,6 @@
+metadata:
+  name: demo-application-1
+
+spec:
+  destination:
+    namespace: 

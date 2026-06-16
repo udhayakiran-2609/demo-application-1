@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-application-1
+  description: demo-application-1
+  annotations:
+    github.com/project-slug: udhayakiran-2609/demo-application-1
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: demo-application-1
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/demo-application-1
